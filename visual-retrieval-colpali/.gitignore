@@ -1,0 +1,14 @@
+.sesskey
+.venv/
+__pycache__/
+ipynb_checkpoints/
+.python-version
+.env
+template/
+*.json
+output/
+pdfs/
+static/full_images/
+static/sim_maps/
+embeddings/
+hf_dataset/
