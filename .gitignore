@@ -1,0 +1,6 @@
+*.iml
+*.idea
+*~
+.vagrant/
+.DS_Store
+target/
