@@ -1,0 +1,5 @@
+package=ai.vespa.example.myembedder
+
+numDims int
+baseUrl string
+model.modelId string
